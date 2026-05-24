@@ -1,0 +1,11 @@
+# Scan and Print - Python Dependencies
+# Install with: pip install -r requirements.txt
+
+# Serial communication with ESP32
+pyserial==3.5
+
+# 3D visualization and plotting
+matplotlib==3.8.0
+
+# Optional: for better matplotlib performance
+numpy>=1.24.0
